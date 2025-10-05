@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "word": "alpha",
+    "color": "red",
+    "price": 100,
+    "height": 50,
+    "width": 30,
+    "brand": "Nike",
+    "lifeSpan": "2 years",
+    "img": "https://via.placeholder.com/150/FF0000/FFFFFF?text=Alpha"
+  },
+  {
+    "id": 2,
+    "word": "bravo",
+    "color": "blue",
+    "price": 200,
+    "height": 60,
+    "width": 40,
+    "brand": "Adidas",
+    "lifeSpan": "3 years",
+    "img": "https://via.placeholder.com/150/0000FF/FFFFFF?text=Bravo"
+  },
+  {
+    "id": 3,
+    "word": "charlie",
+    "color": "green",
+    "price": 300,
+    "height": 70,
+    "width": 50,
+    "brand": "Puma",
+    "lifeSpan": "1.5 years",
+    "img": "https://via.placeholder.com/150/00FF00/FFFFFF?text=Charlie"
+  },
+  {
+    "id": 4,
+    "word": "delta",
+    "color": "yellow",
+    "price": 400,
+    "height": 80,
+    "width": 60,
+    "brand": "Reebok",
+    "lifeSpan": "4 years",
+    "img": "https://via.placeholder.com/150/FFFF00/000000?text=Delta"
+  },
+  {
+    "id": 5,
+    "word": "echo",
+    "color": "purple",
+    "price": 500,
+    "height": 90,
+    "width": 70,
+    "brand": "Under Armour",
+    "lifeSpan": "2.5 years",
+    "img": "https://via.placeholder.com/150/800080/FFFFFF?text=Echo"
+  }
+]
